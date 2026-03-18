@@ -1,0 +1,5 @@
+Build Report
+============
+Project: DevOps Web Page
+Status: SUCCESS
+Deployed via GitHub Actions

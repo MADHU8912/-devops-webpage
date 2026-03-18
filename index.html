@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DevOps Company</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1>DevOps Company</h1>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#pipeline">Pipeline</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <h2>Build. Test. Deploy.</h2>
+    <p>Modern DevOps workflow using GitHub, GitHub Actions, Jenkins, and GitHub Pages.</p>
+    <button onclick="showMessage()">See Deployment Status</button>
+    <p id="statusMsg"></p>
+  </section>
+
+  <section id="services" class="section">
+    <h2>Our Services</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Source Control</h3>
+        <p>Manage code with Git and GitHub.</p>
+      </div>
+      <div class="card">
+        <h3>CI/CD</h3>
+        <p>Automate build and deployment using GitHub Actions.</p>
+      </div>
+      <div class="card">
+        <h3>Jenkins</h3>
+        <p>Run pipeline jobs and generate build reports.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="pipeline" class="section dark">
+    <h2>Pipeline Report</h2>
+    <table>
+      <tr>
+        <th>Stage</th>
+        <th>Status</th>
+      </tr>
+      <tr>
+        <td>Build</td>
+        <td>✔ Success</td>
+      </tr>
+      <tr>
+        <td>Report</td>
+        <td>✔ Generated</td>
+      </tr>
+      <tr>
+        <td>Deploy</td>
+        <td>✔ Live on GitHub Pages</td>
+      </tr>
+    </table>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <p>Email: support@devopscompany.com</p>
+    <p>Phone: +91 98765 43210</p>
+  </section>
+
+  <footer>
+    <p>© 2026 DevOps Company | CI/CD Demo Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
