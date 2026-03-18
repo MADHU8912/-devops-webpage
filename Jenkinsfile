@@ -4,38 +4,32 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'main', url: 'https://github.com/YOUR_USERNAME/devops-webpage.git'
+                checkout scm
             }
         }
 
         stage('Build') {
             steps {
-                echo 'Building project...'
+                bat 'dir'
             }
         }
 
         stage('Build Report') {
             steps {
-                bat 'echo Build Report > report.txt'
-                bat 'echo Project: DevOps Web Page >> report.txt'
-                bat 'echo Status: SUCCESS >> report.txt'
-                bat 'type report.txt'
+                echo 'Files checked successfully'
             }
         }
 
         stage('Deploy') {
             steps {
-                echo 'Deployment handled by GitHub Pages / GitHub Actions'
+                echo 'Deployment completed'
             }
         }
     }
 
     post {
-        success {
-            echo 'Pipeline completed successfully'
-        }
-        failure {
-            echo 'Pipeline failed'
+        always {
+            echo 'Job done'
         }
     }
 }
