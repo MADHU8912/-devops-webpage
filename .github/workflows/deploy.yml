@@ -1,0 +1,38 @@
+name: Build Report and Deploy
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build-report-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Build Step
+        run: echo "Build completed successfully"
+
+      - name: Generate Build Report
+        run: |
+          echo "Build Report" > report.txt
+          echo "============" >> report.txt
+          echo "Project: DevOps Web Page" >> report.txt
+          echo "Status: SUCCESS" >> report.txt
+          echo "Deployed via GitHub Actions" >> report.txt
+          cat report.txt
+
+      - name: Upload Build Report
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-report
+          path: report.txt
+
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: .
